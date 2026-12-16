@@ -14,6 +14,16 @@ In the local **Streamlit** web application users pick **any date from 1 Oct 2022
 
 September 2022 is training-only data (no earlier month to learn from).
 
+## Authors
+
+| Name | GitHub |
+|---|---|
+| Vidushi Kalia | [@vidushi0409](https://github.com/vidushi0409) |
+| Srishti Dwivedi | [@Srishdwi02](https://github.com/Srishdwi02) |
+
+**Guide:** Dr. Shivani Goswami, Assistant Professor, Department of Computer Science and Engineering,
+Thapar Institute of Engineering and Technology, Patiala.
+
 ## Features
 
 - Leakage-free feature pipeline: demand lags (1 h, 24 h, 168 h), rolling mean, previous-hour
